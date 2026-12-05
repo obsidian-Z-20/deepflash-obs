@@ -2,6 +2,8 @@
 
 SillyTavern 的中文互动小说预设（Chat Completion）。管文风、节奏、信息差和角色卡服从。不含角色卡，不含 API 地址，不含密钥。
 
+作者：[obsidian-Z-20](https://github.com/obsidian-Z-20)。
+
 当前版本：[`deepflash-obs-7.0.json`](deepflash-obs-7.0.json)。上一版在 [`versions/deepflash-obs-6.3.json`](versions/deepflash-obs-6.3.json)。
 
 ## 导入
